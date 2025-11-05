@@ -1,0 +1,17 @@
+//
+//  SupabaseConfig.swift.example
+//  DreamTales
+//
+//  IMPORTANT: Copy this file to SupabaseConfig.swift and add your actual credentials
+//  DO NOT commit SupabaseConfig.swift to version control!
+//
+
+import Foundation
+
+enum SupabaseConfig {
+    // Get these values from your Supabase project dashboard
+    // https://app.supabase.com/project/YOUR_PROJECT/settings/api
+
+    static let url = "https://YOUR_PROJECT_REF.supabase.co"
+    static let anonKey = "YOUR_SUPABASE_ANON_KEY_HERE"
+}
